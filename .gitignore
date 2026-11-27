@@ -1,0 +1,16 @@
+# Maven / Java build artifacts
+target/
+*.class
+*.jar
+*.war
+*.ear
+
+# IDE & OS
+.idea/
+*.iml
+.vscode/
+.DS_Store
+
+# Environment & secrets
+.env
+.env.*

@@ -1,0 +1,29 @@
+server:
+  port: 8080
+
+spring:
+  application:
+    name: spring-ai-agents-lab
+  threads:
+    virtual:
+      enabled: true
+  ai:
+    openai:
+      api-key: ${OPENAI_API_KEY:demo-key-replace-me}
+      chat:
+        options:
+          model: gpt-4o-mini
+          temperature: 0.2
+      embedding:
+        options:
+          model: text-embedding-3-small
+    chat:
+      observations:
+        log-prompt: false
+        log-completion: false
+
+management:
+  endpoints:
+    web:
+      exposure:
+        include: health,metrics,prometheus
